@@ -10,7 +10,11 @@
 - **Available on:** VS Code Marketplace & Open VSX Registry.
 - **Languages:** English (primary) | [Português (PT-BR)](#português-pt-br--resumo) | [Español (ES)](#español-es--resumen)
 
-**Install Free:** [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=policyguard-tools.policyguard-rls-auditor) · **Examples:** [`examples/vulnerable_rls.sql`](./examples/vulnerable_rls.sql) vs [`examples/secure_rls.sql`](./examples/secure_rls.sql)
+## Try It Live in Your Browser (Zero Upload)
+
+[Open Interactive Supabase RLS Playground →](https://iberiatools-hub.iberiatools.workers.dev/supabase-rls-security-checklist)
+
+![PolicyGuard Interactive Supabase RLS Playground](./assets/preview-playground.png)
 
 ## Quick Visual Preview
 
@@ -80,4 +84,4 @@
 
 ---
 
-Published by **PolicyGuard Tools** · [IberiaTools Hub](https://iberiatools-hub.iberiatools.workers.dev/) · [Install Free](https://marketplace.visualstudio.com/items?itemName=policyguard-tools.policyguard-rls-auditor).
+Published by **PolicyGuard Tools**.
